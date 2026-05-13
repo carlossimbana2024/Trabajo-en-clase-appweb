@@ -1,3 +1,12 @@
+
+<img width="1581" height="501" alt="image" src="https://github.com/user-attachments/assets/05cbfa45-7cee-4c81-a470-15a8680349c8" />
+
+<img width="1576" height="586" alt="image" src="https://github.com/user-attachments/assets/4cba10a6-69b7-48cc-a0cd-e6e992c40ed5" />
+
+
+
+
+
 # Sistema de Autenticación Fullstack
 
 Este proyecto es una aplicación fullstack de autenticación de usuarios.  
